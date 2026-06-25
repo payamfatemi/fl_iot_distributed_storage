@@ -1,0 +1,16 @@
+dataset:
+  name: TON_IoT
+  raw_dir: data/raw/ton_iot
+  processed_dir: data/processed/ton_iot
+  split_dir: data/splits/ton_iot
+  total_samples_approx: 65000
+  train_ratio: 0.8
+  test_ratio: 0.2
+  expected_formats:
+  - csv
+  - json
+  intended_use:
+  - network_behavior_modeling
+  - latency_estimation
+  - energy_analysis
+  - storage_success_evaluation

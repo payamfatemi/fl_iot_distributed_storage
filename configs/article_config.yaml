@@ -1,0 +1,121 @@
+project:
+  name: fl_iot_distributed_storage
+  phase: 8
+  random_seed: 42
+  output_dir: outputs
+  log_dir: outputs/logs
+  data_dir: data
+article_fixed_settings:
+  title: Optimized Distributed Data Storage in IoT Networks Using Federated Learning
+  datasets:
+  - TON_IoT
+  - IoT-23
+  train_test_split:
+    train_ratio: 0.8
+    test_ratio: 0.2
+  ton_iot_subset:
+    total_samples_approx: 65000
+    train_samples_approx: 52000
+    test_samples_approx: 13000
+  iot23_subset:
+    total_samples_approx: 55000
+    train_samples_approx: 44000
+    test_samples_approx: 11000
+  federated_learning:
+    aggregation: FedAvg
+    raw_data_policy: keep_raw_data_local
+    transmitted_payload:
+    - model_updates
+    - summarized_resource_aware_indicators
+  proposed_method_components:
+  - initial_feasible_data_placement
+  - federated_demand_prediction
+  - node_suitability_estimation
+  - trigger_based_incremental_reconfiguration
+  - online_joint_storage_processing_optimization
+  comparison_methods:
+    proposed: Federated Learning-Aware Distributed Storage
+    baseline_1: Hierarchical Distributed Storage
+    baseline_2: Blockchain-Fog
+  evaluation_variables:
+    node_count:
+      min: 50
+      max: 500
+      step: 50
+      unit: nodes
+    data_generation_rate:
+      min: 0.5
+      max: 5.0
+      step: 0.5
+      unit: Mbps
+    storage_capacity:
+      min: 50
+      max: 500
+      step: 50
+      unit: MB
+  evaluation_metrics:
+  - average_data_access_latency_ms
+  - total_energy_consumption_joule
+  - communication_overhead_kb
+  - data_storage_retrieval_success_rate_percent
+assumed_reproducibility_settings:
+  note: These values are not numerically fixed in the article and are set here for
+    executable simulation reproducibility.
+  federated_learning:
+    rounds: 50
+    local_epochs: 3
+    batch_size: 64
+    learning_rate: 0.001
+    client_participation_ratio: 0.3
+    optimizer: Adam
+    loss: MSELoss
+    aggregation: FedAvg
+    model_architecture: numpy_sigmoid_linear_demand_model
+    popularity_momentum: 0.25
+  objective_weights:
+    alpha_latency: 0.35
+    beta_energy: 0.25
+    gamma_communication: 0.2
+    lambda_node_suitability: 0.1
+    mu_migration: 0.1
+  node_suitability_weights:
+    omega_residual_energy: 0.3
+    omega_link_quality: 0.3
+    omega_inverse_workload: 0.25
+    omega_availability: 0.15
+  reconfiguration_thresholds:
+    tau_popularity: 0.1
+    tau_cost: 0.05
+  migration:
+    budget_fraction_per_round: 0.1
+  storage:
+    default_replication_level: 2
+    default_data_item_size_mb: 1.0
+
+  ablation_study:
+    enabled: true
+    default_scope: fixed
+    variants:
+    - full_proposed
+    - no_federated_popularity
+    - no_node_suitability
+    - no_communication_term
+    - no_migration_penalty
+    - no_trigger_control
+    - static_placement
+paths:
+  raw_ton_iot: data/raw/ton_iot
+  raw_iot23: data/raw/iot23
+  interim: data/interim
+  processed: data/processed
+  splits: data/splits
+  logs: outputs/logs
+  checkpoints: outputs/checkpoints
+  models: outputs/models
+  results_csv: outputs/results/csv
+  results_json: outputs/results/json
+  results_tables: outputs/results/tables
+  figures: outputs/figures
+logging:
+  level: INFO
+  log_file: outputs/logs/fl_iot_storage.log

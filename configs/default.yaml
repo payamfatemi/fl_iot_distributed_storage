@@ -1,0 +1,15 @@
+project:
+  name: fl_iot_distributed_storage
+  phase: 4
+  random_seed: 42
+  output_dir: outputs
+  log_dir: outputs/logs
+  data_dir: data
+runtime:
+  device: cpu
+  num_workers: 0
+  deterministic: true
+  save_intermediate: true
+logging:
+  level: INFO
+  log_file: outputs/logs/fl_iot_storage.log

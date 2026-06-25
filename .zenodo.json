@@ -1,0 +1,31 @@
+{
+  "title": "Federated Learning-Based Distributed Storage Optimization for IoT Networks",
+  "upload_type": "software",
+  "description": "Code and experimental artifacts for the article on optimized distributed data storage in IoT networks using federated learning.",
+  "creators": [
+    {
+      "name": "Fatemi, Payam",
+      "type": "Researcher"
+    }
+  ],
+  "keywords": [
+    "Federated Learning",
+    "Internet of Things",
+    "Distributed Storage",
+    "Data Placement",
+    "Resource Optimization",
+    "Edge Computing"
+  ],
+  "license": "mit",
+  "version": "1.0.0",
+  "access_right": "open",
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/payamfatemi/fl_iot_distributed_storage",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ],
+  "notes": "This archive corresponds to version 1.0.0 of the article code repository. DOI and publication metadata should be updated after the Zenodo release is generated and the article publication details are finalized."
+}

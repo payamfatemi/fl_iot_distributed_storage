@@ -1,0 +1,15 @@
+dataset:
+  name: IoT-23
+  raw_dir: data/raw/iot23
+  processed_dir: data/processed/iot23
+  split_dir: data/splits/iot23
+  total_samples_approx: 55000
+  train_ratio: 0.8
+  test_ratio: 0.2
+  expected_formats:
+  - csv
+  - pcap
+  intended_use:
+  - communication_cost_analysis
+  - reliability_analysis
+  - network_flow_behavior_modeling
