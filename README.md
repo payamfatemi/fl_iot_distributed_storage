@@ -1,5 +1,7 @@
 # Federated Learning-Based Distributed Storage Optimization for IoT Networks
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20854081.svg)](https://doi.org/10.5281/zenodo.20854081)
+
 Full simulation framework for **Optimized Distributed Data Storage in IoT Networks Using Federated Learning**.
 
 This project implements a federated learning-aware distributed storage system for IoT networks. The goal is to simulate how IoT data can be placed, replicated, and reconfigured across IoT, edge, and fog nodes while using federated learning signals to reduce latency, energy consumption, and communication overhead.

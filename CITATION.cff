@@ -12,11 +12,11 @@ repository-code: 'https://github.com/payamfatemi/fl_iot_distributed_storage'
 url: 'https://github.com/payamfatemi/fl_iot_distributed_storage'
 
 version: '1.0.0'
-date-released: '2026-XX-XX'
+date-released: '2026-06-25'
 
 identifiers:
   - type: doi
-    value: 'TO_BE_ADDED_AFTER_ZENODO_RELEASE'
+    value: '10.5281/zenodo.20854081'
 
 license: 'MIT'
 
